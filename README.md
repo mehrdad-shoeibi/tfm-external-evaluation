@@ -2,7 +2,7 @@
 
 Supplementary material for the paper
 
-> Mehrdad Shoeibi and Niloofar Yousefi. **Pre-Registered External Evaluation Yields a Consistent Partial-Replication Category across Three Transcriptomic Foundation Models.** To appear in *Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)*, Gwangju, South Korea, April 2027. ACM.
+> Mehrdad Shoeibi and Niloofar Yousefi. **Pre-Registered External Evaluation Yields a Consistent Partial-Replication Category across Three Transcriptomic Foundation Models.** To appear in *The 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)*, April 5 to 9, 2027, Gwangju, Republic of Korea. ACM. https://doi.org/10.1145/3863959.3873264
 
 Preprint: [arXiv:2608.26170](https://arxiv.org/abs/2608.26170)
 
@@ -22,14 +22,17 @@ This repository contains the supplementary document only. It contains no code an
 @inproceedings{shoeibi2027preregistered,
   author    = {Shoeibi, Mehrdad and Yousefi, Niloofar},
   title     = {Pre-Registered External Evaluation Yields a Consistent Partial-Replication Category across Three Transcriptomic Foundation Models},
-  booktitle = {Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)},
+  booktitle = {The 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)},
   year      = {2027},
-  address   = {Gwangju, South Korea},
-  publisher = {ACM}
+  address   = {Gwangju, Republic of Korea},
+  publisher = {ACM},
+  isbn      = {979-8-4007-3136-5},
+  doi       = {10.1145/3863959.3873264},
+  numpages  = {9}
 }
 ```
 
-The DOI will be added here once ACM assigns it.
+DOI: [10.1145/3863959.3873264](https://doi.org/10.1145/3863959.3873264). ACM registers the DOI when the proceedings are published in the ACM Digital Library, so the link becomes active at that time.
 
 ## License
 
@@ -37,4 +40,4 @@ The contents of this repository are licensed under the [Creative Commons Attribu
 
 ## Contact
 
-Mehrdad Shoeibi (mehrdad.shoeibi@ucf.edu), Department of Industrial Engineering and Management Systems, University of Central Florida.
+Mehrdad Shoeibi (me604598@ucf.edu), Department of Industrial Engineering and Management Systems, University of Central Florida.
